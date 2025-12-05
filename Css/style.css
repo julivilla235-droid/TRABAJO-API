@@ -1,0 +1,205 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f3e7ff 0%, #d9c6ff 100%);
+    padding: 20px;
+    color: #333;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(106, 13, 173, 0.15);
+    border: 1px solid #e0d0ff;
+}
+
+h1 {
+    color: #4a148c;
+    margin-bottom: 20px;
+    font-size: 2.8em;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+#controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input, select, button {
+    padding: 12px 22px;
+    border: 2px solid #c5a3ff;
+    border-radius: 12px;
+    font-size: 1em;
+    transition: all 0.3s;
+    background: white;
+}
+
+input:focus, select:focus {
+    border-color: #8a2be2;
+    outline: none;
+    box-shadow: 0 0 8px rgba(138, 43, 226, 0.4);
+}
+
+button {
+    background: linear-gradient(to right, #8a2be2, #6a0dad);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+    padding: 13px 25px;
+}
+
+button:hover {
+    background: linear-gradient(to right, #9b30ff, #7b1fa2);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(138, 43, 226, 0.4);
+}
+
+.controls-container {
+    text-align: center;
+    margin: 25px 0;
+}
+
+#viewControls button {
+    margin: 0 12px;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 1.05em;
+}
+
+.button-active {
+    background: linear-gradient(to right, #ff4081, #e91e63);
+    box-shadow: 0 5px 15px rgba(233, 30, 99, 0.3);
+}
+
+.button-active:hover {
+    background: linear-gradient(to right, #ff79a9, #f06292);
+}
+
+.muted {
+    text-align: center;
+    color: #7b68ee;
+    margin: 25px 0;
+    font-style: italic;
+    font-size: 1.05em;
+}
+
+#loader {
+    text-align: center;
+    font-size: 1.3em;
+    color: #8a2be2;
+    margin: 40px 0;
+    font-weight: bold;
+}
+
+.cards-view {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+    margin: 35px 0;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 12px 28px rgba(106, 13, 173, 0.12);
+    transition: transform 0.4s, box-shadow 0.4s;
+    position: relative;
+    border-top: 5px solid #9b30ff;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(106, 13, 173, 0.2);
+}
+
+.card h3 {
+    color: #4a148c;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #d1b3ff;
+    padding-bottom: 12px;
+    font-size: 1.5em;
+}
+
+.card p {
+    margin: 12px 0;
+    color: #555;
+    line-height: 1.5;
+}
+
+.btn-fav {
+    background: linear-gradient(to right, #ff9800, #ff5722);
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 1.05em;
+    font-weight: bold;
+}
+
+.btn-fav:hover {
+    background: linear-gradient(to right, #ffb74d, #ff8a65);
+}
+
+#pagination {
+    text-align: center;
+    margin: 50px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+#pageInfo {
+    font-weight: bold;
+    color: #6a0dad;
+    margin: 0 20px;
+    font-size: 1.1em;
+    min-width: 120px;
+}
+
+#btnPrev, #btnNext {
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-size: 1.1em;
+}
+
+#pageJump input {
+    padding: 10px;
+    text-align: center;
+    border: 2px solid #c5a3ff;
+    border-radius: 8px;
+    width: 70px;
+}
+
+#pageJump button {
+    padding: 10px 24px;
+    margin-left: 12px;
+    border-radius: 10px;
+}
+
+.error {
+    color: #d32f2f;
+    background: #ffebee;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 30px auto;
+    max-width: 600px;
+    border-left: 5px solid #d32f2f;
+}
